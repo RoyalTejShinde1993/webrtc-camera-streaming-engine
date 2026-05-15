@@ -1,0 +1,13 @@
+
+stream:
+  protocol: webrtc
+  resolution: 1920x1080
+  fps: 30
+
+network:
+  rtp_port: 5000
+  rtsp_port: 8554
+
+performance:
+  numa_enabled: true
+  cpu_pinning: true

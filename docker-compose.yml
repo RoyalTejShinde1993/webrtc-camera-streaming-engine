@@ -1,0 +1,9 @@
+
+version: '3'
+
+services:
+  webrtc-stream-engine:
+    build: .
+    container_name: webrtc-stream-engine
+    privileged: true
+    network_mode: host
